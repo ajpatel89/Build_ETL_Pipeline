@@ -63,25 +63,19 @@ main.py          → Orchestrates the full pipeline end-to-end
 
 ## 🚀 How to Run
 
-**1. Clone the repository**
-```bash
-git clone https://github.com/Robin6551/retail-etl-project.git
-cd retail-etl-project
-```
-
-**2. Install dependencies**
+**1. Install dependencies**
 ```bash
 pip install pandas sqlalchemy psycopg2-binary
 ```
 
-**3. Configure your PostgreSQL connection**
+**2. Configure your PostgreSQL connection**
 
 Update the connection string in `load.py`:
 ```python
 DATABASE_URL = "postgresql://username:password@localhost:5432/retail_db"
 ```
 
-**4. Run the pipeline**
+**3. Run the pipeline**
 ```bash
 python main.py
 ```
